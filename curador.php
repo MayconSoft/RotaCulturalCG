@@ -82,7 +82,6 @@ $resultado = mysqli_query($conexao, $sql);
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Painel do Curador - Agenda Cultural CG</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -93,7 +92,6 @@ $resultado = mysqli_query($conexao, $sql);
     <link rel="stylesheet" href="css/style.css">
     <link rel="icon" href="img/logo.svg" type="image/svg+xml">
 </head>
-
 <body>
 
     <header>
